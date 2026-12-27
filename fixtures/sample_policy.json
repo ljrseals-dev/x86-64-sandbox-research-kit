@@ -1,0 +1,8 @@
+{
+  "writable_executable_memory": true,
+  "code_pages_mutable_after_load": true,
+  "opcode_allowlist": true,
+  "read_syscall_available": true,
+  "signature_only_syscall_filter": true,
+  "static_binary_scan_is_only_syscall_control": true
+}
